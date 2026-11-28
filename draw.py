@@ -1,14 +1,13 @@
-"""The World in One Page — Thursday 26 November 2026.
+"""The World in One Page — Friday 27 November 2026.
 
 A one-page broadsheet in the manner of a classic newspaper front page:
 blackletter nameplate, folio lines, hairline rules, justified serif
-columns.  The 45 stories are the verified, date-checked set for
-26 November 2026 (3 heroes + 12 cards + 30 briefs); the date-check
+columns.  The 43 stories are the verified, date-checked set for
+27 November 2026 (2 heroes + 8 cards + 33 briefs); the date-check
 box on the page names the wrong-day stories left out.  Rendered at
 2x and downscaled so the small type stays crisp; the build is fully
 deterministic.  Fonts ship in ./fonts (system paths are the
-fallback), and the map data in ./data, so the program runs
-self-contained with no network.
+fallback), so the program runs self-contained with no network.
 """
 
 import os

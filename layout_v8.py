@@ -5,8 +5,8 @@ but every picture is a generated raster scene pasted at a fixed
 slot.  Each source image is centre-cropped to the slot's aspect
 ratio and resized — never stretched — so the aspect the page
 shows is the aspect the scene was composed at, within a few
-percent.  Content is content_v8, the v6 audited pool re-selected:
-2 heroes + 8 illustrated cards + 20 briefs.
+percent.  Content is content_v8, this edition's own audited pool:
+2 heroes + 8 illustrated cards + 33 briefs, 43 stories in all.
 """
 
 import os

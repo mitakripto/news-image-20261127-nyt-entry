@@ -114,7 +114,7 @@ BRIEFS = [
     ("EUROPE", "France Face South Africa in Rugby Final Sunday"),
     ("ASIA", "Reuters: $254m Orders Shift Bangladesh to India"),
     ("AFRICA", "Purple Group Probes Cybersecurity Incident"),
-    ("ASIA", "India Examines Tata Steel\u2013APL Apollo Deal"),
+    ("ASIA", "India Examines Tata Steel–APL Apollo Deal"),
     ("EUROPE", "Italy Ex-Police Chief's Suicide Note Released"),
     ("N. AMERICA", "Black Friday Carts Hold Necessities, Too"),
     ("N. AMERICA", "Reuters: Hackers Breached Air Force Cloud One"),
@@ -136,7 +136,7 @@ DATE_CHECK = (
     "Not Friday's news, and not printed as if it were: Thursday's "
     "Gaza strikes, 10 dead incl. Hamas official Khaled Abu Nada · "
     "the Jazan refinery hit (Thursday) · tanker mine claims off "
-    "Khasab (Wed\u2013Thu) · the Kuwait drone attack (Thursday \u2014 "
+    "Khasab (Wed–Thu) · the Kuwait drone attack (Thursday — "
     "yesterday's lead) · the Macy's parade postponement (Thursday) · "
     "Cairo's tanker fire, 31 dead (Wednesday) · the Depardieu trial "
     "ruling (Thursday) · the FCC's SpaceX satellite approval "
